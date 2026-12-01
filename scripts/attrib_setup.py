@@ -42,3 +42,14 @@ S_fault = 3.49 / v.groupby("VehId")["ltft1_mean"].std().median(); ksd = kraw.std
 z = lambda x, ref: (x - ref.mean()) / ref.std()
 kzn = z(kraw, kraw)
 
+
+if os.environ.get("KIN_REF", "fleet") == "vehicle":
+    # Vehicle-referenced kinematic score: each trip's score relative to the same vehicle's own trips (mean and spread),
+    # which removes route and vehicle offsets. Implemented on the feature matrix so that every downstream script, which
+    # scores Zv @ Wk and standardizes over the panel, uses the vehicle-referenced score and injects the driver effect in
+    # its units. Invariant: the score has zero mean within every vehicle and unit pooled variance after standardizing.
+    _g = pd.Series(kraw).groupby(grp); _vm = _g.transform("mean").to_numpy(); _vs = _g.transform("std").to_numpy() + 1e-9
+    _Zm = pd.DataFrame(Zv).groupby(grp).transform("mean").to_numpy()
+    Zv = (Zv - _Zm) / _vs[:, None]; kraw = Zv @ Wk; ksd = kraw.std(); kzn = z(kraw, kraw)
+    assert np.allclose(kraw, (Zv @ Wk)) and np.abs(pd.Series(kraw).groupby(grp).mean()).max() < 1e-9
+    assert np.allclose(pd.Series(kraw).groupby(grp).std(), 1.0, atol=1e-6)
