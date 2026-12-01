@@ -48,7 +48,7 @@ Run from the repository root, for example `python scripts/p1_features.py`.
 | Exploratory vehicle-level check | `p65_vehicle_level_control.py`, `p67_vehicle_guarantee_robustness.py` | Appendix I, Table 18 |
 | Fixed-car replications and outputs without an injected cause | `p29_hcrl.py`, `p31_sonata.py`, `p32_trim_echo.py`, `p34_false_fault_rate.py`, `p68_fleet_outputs_and_roc.py` | Section 8.5, Table 10 |
 | Seasonal drift, rolling reference, change detectors | `p26_seasonal_zero.py`, `p49_rolling_onset.py`, `p55_change_detectors.py`, `p61_history_and_drivers.py` | Section 8.6, Appendices E and F, Tables 13 and 14 |
-| Vehicle-level alarm policy (200 splits, matched false-alarm rate) | `p69_vehicle_alarm_policy.py` | Section 8.6, Table 11 |
+| Vehicle-level alarm detectors (two-sided rules, EWMA, CUSUM; 200 splits, matched false-alarm rate) | `p70_alarm_detectors_two_sided.py`, `p69_vehicle_alarm_policy.py` | Section 8.6, Table 11 |
 | Road car, cold start, bank divergence | `p41_opel_panel.py`, `p28_coldstart.py`, `p38_bank_divergence.py` | Section 8.6, Appendices D and E |
 | Figures | `make_figures.py`, `fig_overview.py`, `fig_reanchor.py`, `fig_attribution_corrected.py`, `fig7.py`, `fig_*.py` | Figures 1 to 9 |
 

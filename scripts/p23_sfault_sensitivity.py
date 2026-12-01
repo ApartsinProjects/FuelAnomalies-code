@@ -65,7 +65,7 @@ for Sf in [0.5,0.8,1.0,1.33,1.66,1.95,2.0,2.5,3.0,3.5]:
     sweep[str(Sf)]={"empirical":round(emp_acc(Sf),3),"closed_form":round(cf_acc(Sf),3)}
 R["S_driver"]=round(float(S_driver),2); R["S_fault_current"]=round(float(S_fault_current),2)
 R["A_sfault_sweep"]=sweep
-R["A_note"]="S_fault=1.66 is the bench-AFR/fleet-trim transfer constant; sweep shows the operating curve. At S_fault=0.5 (weak trim response) acc still %.3f; at 3.0 acc %.3f."%(cf_acc(0.5),cf_acc(3.0))
+R["A_note"]="S_fault is the bench-to-fleet transfer constant (1.94 in the paper); sweep shows the operating curve. At S_fault=0.5 (weak trim response) acc still %.3f; at 3.0 acc %.3f."%(cf_acc(0.5),cf_acc(3.0))
 
 # ---------- (B) combustion aggregation AUC on EngineFaultDB ----------
 e=pd.read_csv(os.path.join(RAW,"EngineFaultDB_Final.csv"))
