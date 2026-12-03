@@ -1,4 +1,4 @@
-# Code for "Driver or Fueling Fault? A Fuel-Trim Fault Screen with a Driving-Style Indicator for Vehicle Fleets Without Joint Cause Labels"
+# Code for "Driver or Fueling Fault? Fleet Fuel-Trim Alarms with a Driving-Style Indicator"
 
 This repository contains the analysis code behind every number, table and figure in the manuscript. All datasets are
 public and are downloaded from their original sources; none is redistributed here.
