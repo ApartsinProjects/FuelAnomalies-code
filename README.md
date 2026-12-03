@@ -36,16 +36,16 @@ Run from the repository root, for example `python scripts/p1_features.py`.
 
 | Step | Scripts | Paper |
 |---|---|---|
-| Data audit, VED trip features, panel flow | `p0_audit.py`, `p1_features.py`, `p62_panel_flow.py`, `p63_signature_features.py` | Sections 3, 4.2 to 4.4, Table 19 |
-| Expected-fuel model and variance decomposition | `p2_*.py`, `p3_decomposition.py`, `p9_ved_stats.py`, `p10_consolidated.py` | Section 6.1, Appendix L, Table 20 |
+| Data audit, VED trip features, panel flow | `p0_audit.py`, `p1_features.py`, `p62_panel_flow.py`, `p63_signature_features.py` | Sections 3, 4.2 to 4.4, Table 20 |
+| Expected-fuel model and variance decomposition | `p2_*.py`, `p3_decomposition.py`, `p9_ved_stats.py`, `p10_consolidated.py` | Section 6.1, Appendix L, Table 21 |
 | Kinematic-signature validation | `p4_*.py`, `p15_uah_e6.py`, `p66_uah_within_driver.py`, `p68_fleet_outputs_and_roc.py` | Section 6.2, Figure 2, Appendix A |
 | Measured fueling faults (fault magnitude) | `p30_liuice_leak.py`, `p37_liuice_maf_dose.py`, `p60_bench_and_target_checks.py` | Section 7 |
-| Engine-bench emission signature | `p45_bench_ci.py`, `diagnostics/p47_bench_conditions.py` | Appendix G, Table 12 |
+| Engine-bench emission signature | `p45_bench_ci.py`, `diagnostics/p47_bench_conditions.py` | Appendix G, Table 13 |
 | Signature contrast on real vehicles and robustness | `p48_signature_contrast_real.py`, `p54_kinematic_link_checks.py`, `p64_axis_r2_panel.py`, `p25_eq2_reconcile.py`, `p40_fuelcut_bias.py` | Section 8.1, Table 4, Figure 3, Appendix C |
-| Detection and feature-relevance baselines | `p7_baselines.py`, `p33_attribution_baselines.py` | Section 8.3, Appendix I, Table 13 |
-| Injected ground truth, operating points, misspecified injections | `p17_attribution_fixed.py`, `p20`-`p24`, `p36_revision_checks.py`, `p39_trip_effect_size.py`, `p52_misspecified_injection.py`, `p57_real_shaped_injection.py`, `p59_physical_perturbation.py` | Sections 4.6, 8.2, Table 16, Figure 5, Appendix B |
-| Four-condition test, simple rules, ablation, abstention audit | `p58_factorial_and_baselines.py`, `p35_ablation_runtime.py`, `p19_conformal.py` | Sections 8.2, 8.3, Table 5, Appendix I, Tables 14, 17 and 18 |
-| Exploratory vehicle-level check | `p65_vehicle_level_control.py`, `p67_vehicle_guarantee_robustness.py` | Appendix I, Table 15 |
+| Detection and feature-relevance baselines | `p7_baselines.py`, `p33_attribution_baselines.py` | Section 8.3, Appendix I, Table 14 |
+| Injected ground truth, operating points, misspecified injections | `p17_attribution_fixed.py`, `p20`-`p24`, `p36_revision_checks.py`, `p39_trip_effect_size.py`, `p52_misspecified_injection.py`, `p57_real_shaped_injection.py`, `p59_physical_perturbation.py` | Sections 4.6, 8.2, Table 17, Figure 5, Appendix B |
+| Four-condition test, simple rules, ablation, abstention audit | `p58_factorial_and_baselines.py`, `p35_ablation_runtime.py`, `p19_conformal.py` | Sections 8.2, 8.3, Table 5, Appendix I, Tables 15, 18 and 19 |
+| Exploratory vehicle-level check | `p65_vehicle_level_control.py`, `p67_vehicle_guarantee_robustness.py` | Appendix I, Table 16 |
 | Fixed-car replications and outputs without an injected cause | `p29_hcrl.py`, `p31_sonata.py`, `p32_trim_echo.py`, `p34_false_fault_rate.py`, `p68_fleet_outputs_and_roc.py` | Section 8.4, Table 6 |
 | Seasonal drift, rolling reference, change detectors | `p26_seasonal_zero.py`, `p49_rolling_onset.py`, `p55_change_detectors.py`, `p61_history_and_drivers.py` | Section 8.5, Appendices E and F, Tables 9 and 10 |
 | Vehicle-referenced kinematic score (deployed configuration, co-computed) | `p71_vehicle_referenced_score.py` | Section 4.6, Table 6 |
@@ -54,6 +54,7 @@ Run from the repository root, for example `python scripts/p1_features.py`.
 | Signature contrast under the trim-corrected target | `p75_signature_contrast_eq2.py` | Section 8.1 |
 | Vehicle alarm calibrated on other vehicles | `p74_alarm_out_of_sample.py` | Section 8.5 |
 | Alarm at smaller false-alarm budgets | `p77_alarm_rate_curve.py` | Section 8.5, Appendix F |
+| Alarm variants: leak-shaped fault, on-board monitor, persistence rules | `p78_alarm_shapes_rules_obd.py` | Section 8.5, Appendix F, Table 12 |
 | Behaviour and trim variance on one target | `p76_axis_r2_both_targets.py` | Section 8.1, Appendix C |
 | Road car, cold start, bank divergence | `p41_opel_panel.py`, `p28_coldstart.py`, `p38_bank_divergence.py` | Section 8.5, Appendices D and E |
 | Figures | `make_figures.py`, `fig_overview.py`, `fig_reanchor.py`, `fig_attribution_corrected.py`, `fig7.py`, `fig_*.py` | Figures 1 to 10 |
