@@ -14,8 +14,11 @@ cols = [RED if abs(x + 0.5) > 5 else BLUE for x in bins[:-1]]
 n, _, patches = ax.hist(b, bins=bins, edgecolor="white", linewidth=0.6)
 for p, c in zip(patches, cols): p.set_facecolor(c)
 for x in (-5, 5): ax.axvline(x, color=GRAY, lw=0.9, ls="--")
-ax.axvline(10.6, color=INK, lw=1.0, ls=":")
-ax.text(10.9, max(n) * 0.92, "road car vs fill-ups:\nEq. 1 misses 10.6%", fontsize=8.5, va="top")
+# road car (Opel, p41): fuel-weighted Eq.2/Eq.1 - 1 over its 28 tanks, on the same scale as the histogram
+O = json.load(open(os.path.join(ROOT, "data", "processed", "p41_opel_panel.json")))["A"]["per_interval"]
+road = 100 * (sum(x["eq2"] for x in O) / sum(x["eq1"] for x in O) - 1)
+ax.axvline(road, color=INK, lw=1.0, ls=":")
+ax.text(road + 0.3, max(n) * 0.92, f"road car: {road:+.1f}%" + chr(10) + "(Eq. 1 misses 10.6%" + chr(10) + "of pumped fuel)", fontsize=8.5, va="top")
 ax.text(-13.5, max(n) * 0.92, f"{R['vehicles']} vehicles\nbeyond ±5%: {100 * R['T1_vehicle_bias_pct']['share_abs_above_5pct']:.0f}%", fontsize=8.5, va="top")
 ax.set_xlabel("fuel missed by the trim-blind estimate, % of vehicle fuel (Eq. 2 / Eq. 1 − 1)")
 ax.set_ylabel("vehicles")

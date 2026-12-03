@@ -13,8 +13,8 @@ ax.axhline(R["fuel_only_measured_acc"],ls=":",color=GRAY,lw=1.4,label="fuel magn
 OP=json.load(open(os.path.join(ROOT,"data","processed","p24_operating_points.json")))
 w=OP["window_level_d0.65"]["accuracy"]; t=OP["trip_level_d1.3"]["accuracy"]
 ax.plot([0.65],[w],"*",color=INK,ms=14); ax.plot([1.3],[t],"*",color=INK,ms=14)
-ax.annotate("window operating point" + chr(10) + "(d=0.65): %.3f" % w, xy=(0.65,w), xytext=(0.72,0.66), fontsize=8.5, arrowprops=dict(arrowstyle="->",color=INK,lw=1))
-ax.annotate("trip operating point" + chr(10) + "(d=1.3): %.3f" % t, xy=(1.3,t), xytext=(0.62,0.93), fontsize=8.5, arrowprops=dict(arrowstyle="->",color=INK,lw=1))
+ax.annotate("low-effect operating point" + chr(10) + "(d=0.65): %.3f" % w, xy=(0.65,w), xytext=(0.72,0.66), fontsize=8.5, arrowprops=dict(arrowstyle="->",color=INK,lw=1))
+ax.annotate("high-effect operating point" + chr(10) + "(d=1.3): %.3f" % t, xy=(1.3,t), xytext=(0.62,0.93), fontsize=8.5, arrowprops=dict(arrowstyle="->",color=INK,lw=1))
 ax.set_xlim(0.4,max(xs)+0.1)
 SF=R["S_fault_bench"]; ax.axvline(SF,color=BLUE,lw=1,ls="--",alpha=0.6); ax.text(SF+0.03,0.75,"fault magnitude"+chr(10)+"(measured, %.2f)"%SF,fontsize=8,color=BLUE)
 ax.set_xlabel("driver aggression severity  (Cohen's d on kinematic score)")
