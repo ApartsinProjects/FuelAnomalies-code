@@ -16,7 +16,7 @@ IJPHM = "--ijphm" in sys.argv     # International Journal of Prognostics and Hea
 ARXIV = "--arxiv" in sys.argv     # generic arXiv preprint: article class, two columns, with authors, natbib author-year
 AUTH = TWOCOL or ARXIV or IJPHM
 OUT = os.path.join(ROOT, "latex_twocol" if TWOCOL else ("latex_arxiv" if ARXIV else ("latex_ijphm" if IJPHM else "latex_eaai"))); SKILL = os.path.expanduser("~/.claude/skills/html2tex")
-TITLE = "Driver or Fueling Fault? Fleet Fuel-Trim Alarms with a Driving-Style Indicator"
+TITLE = "Screening Vehicle Fleets for Fueling Faults with the Long-Term Fuel Trim and a Driving-Style Indicator"
 KEYWORDS = ["fleet health monitoring", "fault isolation", "fuel trim", "on-board diagnostics", "driver behaviour", "selective classification"]
 h = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 
