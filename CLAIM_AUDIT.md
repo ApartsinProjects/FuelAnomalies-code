@@ -48,3 +48,4 @@ Signature features: the VED fleet's four signature features are recomputed with 
 Leakage assertions: `p19_conformal.py` and `p58_factorial_and_baselines.py` assert no vehicle and no base trip on both
 sides of a calibration/test split; `p58` also asserts the fusion equals the linear likelihood-ratio rule;
 `p62_panel_flow.py` asserts the 11,304 / 136 panel.
+| Trim-blind fuel bias across the fleet (Sec. 8.7, Figure 4, abstract, conclusion) | 139 vehicles, 11,520 trips: median |Eq.2/Eq.1-1| 2.9% [2.0, 3.4]; beyond 5%: 27% [19, 35]; beyond 10%: 12%; range -11.4% to +25.0%; fleet 2.9%; split-half r 0.99; 46% of vehicles move at least one decile | VED | vehicle | D | `p73_trim_blind_fuel_bias.py`, `fig_trim_bias.py` |
