@@ -51,6 +51,8 @@ Run from the repository root, for example `python scripts/p1_features.py`.
 | Vehicle-referenced kinematic score (deployed configuration, co-computed) | `p71_vehicle_referenced_score.py` | Section 4.6, Table 6 |
 | Vehicle-level alarm detectors (two-sided rules, EWMA, CUSUM; 200 splits, matched false-alarm rate) | `p70_alarm_detectors_two_sided.py`, `p69_vehicle_alarm_policy.py` | Section 8.5, Table 7 |
 | Trim-blind fuel bias across the fleet | `p73_trim_blind_fuel_bias.py`, `fig_trim_bias.py` | Section 8.6 |
+| Signature contrast under the trim-corrected target | `p75_signature_contrast_eq2.py` | Section 8.1 |
+| Vehicle alarm calibrated on other vehicles | `p74_alarm_out_of_sample.py` | Section 8.5 |
 | Road car, cold start, bank divergence | `p41_opel_panel.py`, `p28_coldstart.py`, `p38_bank_divergence.py` | Section 8.5, Appendices D and E |
 | Figures | `make_figures.py`, `fig_overview.py`, `fig_reanchor.py`, `fig_attribution_corrected.py`, `fig7.py`, `fig_*.py` | Figures 1 to 10 |
 
