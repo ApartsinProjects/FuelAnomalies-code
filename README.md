@@ -55,6 +55,7 @@ Run from the repository root, for example `python scripts/p1_features.py`.
 | Vehicle alarm calibrated on other vehicles | `p74_alarm_out_of_sample.py` | Section 8.5 |
 | Alarm at smaller false-alarm budgets | `p77_alarm_rate_curve.py` | Section 8.5, Appendix F |
 | Alarm variants: leak-shaped fault, on-board monitor, persistence rules | `p78_alarm_shapes_rules_obd.py` | Section 8.5, Appendix F, Table 12 |
+| Tuned comparison detectors, false-alarm spread over vehicles | `p79_tuned_detectors_fa_spread.py` | Section 8.5, Appendix F, Table 12 |
 | Behaviour and trim variance on one target | `p76_axis_r2_both_targets.py` | Section 8.1, Appendix C |
 | Road car, cold start, bank divergence | `p41_opel_panel.py`, `p28_coldstart.py`, `p38_bank_divergence.py` | Section 8.5, Appendices D and E |
 | Figures | `make_figures.py`, `fig_overview.py`, `fig_reanchor.py`, `fig_attribution_corrected.py`, `fig7.py`, `fig_*.py` | Figures 1 to 10 |
