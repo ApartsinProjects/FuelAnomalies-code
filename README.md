@@ -1,4 +1,4 @@
-# Code for "Screening Vehicle Fleets for Fueling Faults with the Long-Term Fuel Trim and a Driving-Style Indicator"
+# Code for "Screening Vehicle Fleets for Fueling Faults with the Long-Term Fuel Trim"
 
 This repository contains the analysis code behind every number, table and figure in the manuscript. All datasets are
 public and are downloaded from their original sources; none is redistributed here.
